@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rock, Paper, Scissors against the computer. First to 5 points wins.">
+  <title>Rock, Paper, Scissors</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <h1>Rock, Paper, Scissors</h1>
+    <p>Beat the computer. First to 5 points wins the match.</p>
+  </header>
+
+  <main>
+    <section class="scoreboard" aria-label="Scoreboard">
+      <div class="score score-player">
+        <h2>You</h2>
+        <p id="score-player" class="score-value">0</p>
+      </div>
+      <div class="score score-computer">
+        <h2>Computer</h2>
+        <p id="score-computer" class="score-value">0</p>
+      </div>
+    </section>
+
+    <section class="arena" aria-label="Current round">
+      <p id="hand-player" class="hand hand-player" aria-hidden="true">❔</p>
+      <p class="versus" aria-hidden="true">vs</p>
+      <p id="hand-computer" class="hand hand-computer" aria-hidden="true">❔</p>
+      <p id="message" class="message" role="status">Pick your move.</p>
+    </section>
+
+    <section aria-labelledby="moves-title">
+      <h2 id="moves-title" class="visually-hidden">Choose your move</h2>
+      <div id="moves" class="moves">
+        <button type="button" class="move" data-move="rock"><span class="move-icon" aria-hidden="true">✊</span>Rock</button>
+        <button type="button" class="move" data-move="paper"><span class="move-icon" aria-hidden="true">✋</span>Paper</button>
+        <button type="button" class="move" data-move="scissors"><span class="move-icon" aria-hidden="true">✌️</span>Scissors</button>
+      </div>
+    </section>
+
+    <section class="history" aria-labelledby="history-title">
+      <h2 id="history-title">Round history</h2>
+      <ul id="history" class="history-list"></ul>
+    </section>
+
+    <button type="button" id="reset" class="reset">Reset match</button>
+  </main>
+</body>
+</html>

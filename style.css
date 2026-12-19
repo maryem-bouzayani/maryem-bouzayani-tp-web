@@ -1,0 +1,84 @@
+/* Home page: whitewash and Sidi Bou Saïd blue, matching the converter */
+:root {
+  --ground: #f4f5f1;
+  --paper: #ffffff;
+  --ink: #17202a;
+  --muted: #556270;
+  --blue: #1b4f9c;
+  --on-blue: #ffffff;
+  --tint: #e8eef7;
+  --line: #cfd6dc;
+  --display: "Iowan Old Style", Georgia, "Times New Roman", serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ground: #0f1722;
+    --paper: #172231;
+    --ink: #eaf0f6;
+    --muted: #a2b0bf;
+    --blue: #8db4ee;
+    --on-blue: #0f1722;
+    --tint: #1f3047;
+    --line: #2c3b4d;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+/* Header band with the name and the program */
+.hero { padding: 2.5rem 1rem; background: var(--blue); color: var(--on-blue); }
+.hero-inner { max-width: 40rem; margin: 0 auto; }
+.hero h1 { margin: 0; font-family: var(--display); font-size: clamp(2rem, 8vw, 3.2rem); line-height: 1.1; }
+.hero p { margin: 0.5rem 0 0; }
+.hero .program { font-size: 1.2rem; font-weight: 600; }
+
+main { max-width: 40rem; margin: 0 auto; padding: 2rem 1rem 1rem; }
+main h2 { margin: 0 0 1rem; font-size: 1.3rem; }
+
+/* Numbered list of projects: each row is one big link */
+.projects { margin: 0; padding: 0; list-style: none; counter-reset: project; }
+.projects li { margin-bottom: 0.75rem; counter-increment: project; }
+
+.projects a {
+  display: grid;
+  grid-template-columns: 2.5rem 1fr;
+  column-gap: 1rem;
+  padding: 1rem 1.1rem;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--blue);
+  border-radius: 0.3rem;
+  color: inherit;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.2s;
+}
+.projects a::before {
+  content: counter(project);
+  grid-row: 1 / span 2;
+  color: var(--blue);
+  font-family: var(--display);
+  font-size: 2rem;
+  line-height: 1;
+}
+.projects a:hover { background: var(--tint); transform: translateX(4px); }
+.projects a:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+
+.projects h3 { margin: 0; font-size: 1.1rem; }
+.projects p { margin: 0.2rem 0 0; color: var(--muted); }
+
+.footer { max-width: 40rem; margin: 0 auto; padding: 1rem 1rem 2rem; color: var(--muted); font-size: 0.85rem; }
+.footer p { margin: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .projects a { transition: none; }
+  .projects a:hover { transform: none; }
+}

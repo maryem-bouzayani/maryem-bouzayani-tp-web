@@ -1,0 +1,430 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dayflow | Your Pretty Little To-Do Space</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript -->
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- BACKGROUND DECORATIONS -->
+
+    <img src="images/roses.png" class="decoration rose rose-top" alt="">
+    <img src="images/roses.png" class="decoration rose rose-bottom" alt="">
+    <img src="images/sparkles.png" class="decoration sparkle sparkle-top" alt="">
+    <img src="images/hearts.png" class="decoration hearts" alt="">
+
+
+    <div class="app-container">
+
+        <!-- =================================
+             SIDEBAR
+        ================================== -->
+
+        <aside class="sidebar">
+
+            <!-- Logo -->
+
+            <div class="brand">
+
+                <img src="images/logo.png" alt="Dayflow logo" class="logo">
+
+                <div class="brand-text">
+                    <h2>dayflow<span>.</span></h2>
+                    <p>your little happy place</p>
+                </div>
+
+            </div>
+
+
+            <!-- Sidebar decoration -->
+
+            <div class="sidebar-decoration">
+                <img src="images/bows.png" alt="Pink bows">
+            </div>
+
+
+            <!-- Navigation -->
+
+            <p class="menu-label">MENU</p>
+
+            <nav class="navigation">
+
+                <button class="nav-link active" data-view="all">
+                    <span>♡</span>
+                    All Tasks
+                </button>
+
+                <button class="nav-link" data-view="today">
+                    <span>☼</span>
+                    Today
+                </button>
+
+                <button class="nav-link" data-view="important">
+                    <span>☆</span>
+                    Important
+                </button>
+
+                <button class="nav-link" data-view="completed">
+                    <span>✓</span>
+                    Completed
+                </button>
+
+            </nav>
+
+
+            <!-- Sidebar message -->
+
+            <div class="sidebar-card">
+
+                <img src="images/roses.png" alt="" class="sidebar-flower">
+
+                <h3>Little steps matter.</h3>
+
+                <p>
+                    One task at a time,
+                    one day at a time.
+                </p>
+
+            </div>
+
+
+            <!-- Sidebar footer -->
+
+            <div class="sidebar-bottom">
+                <p>Made with ♡ for your dreams</p>
+            </div>
+
+        </aside>
+
+
+
+        <!-- =================================
+             MAIN CONTENT
+        ================================== -->
+
+        <main class="main-content">
+
+
+            <!-- TOP BAR -->
+
+            <header class="topbar">
+
+                <div>
+
+                    <p class="welcome-text">
+                        A LITTLE SPACE FOR YOU
+                    </p>
+
+                    <h1 id="pageTitle">
+                        My Tasks <span>♡</span>
+                    </h1>
+
+                    <p id="currentDate" class="date-text"></p>
+
+                </div>
+
+
+                <!-- Dark mode button -->
+
+                <button
+                    id="themeToggle"
+                    class="theme-button"
+                    type="button"
+                    title="Change theme"
+                >
+                    ☾
+                </button>
+
+            </header>
+
+
+
+            <!-- =================================
+                 WELCOME BANNER
+            ================================== -->
+
+            <section class="welcome-banner">
+
+                <div class="banner-content">
+
+                    <p class="banner-small">
+                        HELLO, BEAUTIFUL!
+                    </p>
+
+                    <h2>
+                        Make today<br>
+                        your own little story.
+                    </h2>
+
+                    <p>
+                        Organize your thoughts, follow your dreams,
+                        and enjoy the little things.
+                    </p>
+
+                </div>
+
+
+                <div class="banner-image">
+
+                    <img
+                        src="images/bows.png"
+                        alt="Decorative pink bows"
+                    >
+
+                </div>
+
+
+                <img
+                    src="images/sparkles.png"
+                    alt=""
+                    class="banner-sparkles"
+                >
+
+            </section>
+
+
+
+            <!-- =================================
+                 STATISTICS
+            ================================== -->
+
+            <section class="statistics">
+
+
+                <!-- Total tasks -->
+
+                <div class="stat-card">
+
+                    <div class="stat-icon pink">
+                        ♡
+                    </div>
+
+                    <div>
+                        <p>Total Tasks</p>
+                        <h2 id="totalTasks">0</h2>
+                    </div>
+
+                </div>
+
+
+
+                <!-- Active tasks -->
+
+                <div class="stat-card">
+
+                    <div class="stat-icon purple">
+                        ✧
+                    </div>
+
+                    <div>
+                        <p>In Progress</p>
+                        <h2 id="activeTasks">0</h2>
+                    </div>
+
+                </div>
+
+
+
+                <!-- Completed tasks -->
+
+                <div class="stat-card">
+
+                    <div class="stat-icon green">
+                        ✓
+                    </div>
+
+                    <div>
+                        <p>Completed</p>
+                        <h2 id="completedTasks">0</h2>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================
+                 TASK MANAGEMENT
+            ================================== -->
+
+            <section class="task-section">
+
+
+                <!-- Section heading -->
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <p class="section-subtitle">
+                            YOUR LITTLE TO-DO LIST
+                        </p>
+
+                        <h2>
+                            Add a new task <span>♡</span>
+                        </h2>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Add task form -->
+
+                <form id="taskForm" class="task-form">
+
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="What would you like to accomplish?"
+                        autocomplete="off"
+                    >
+
+                    <button type="submit" class="add-button">
+                        + Add Task
+                    </button>
+
+                </form>
+
+
+
+                <!-- Task table heading and filters -->
+
+                <div class="task-toolbar">
+
+                    <h3>Your tasks</h3>
+
+
+                    <div class="filters">
+
+                        <button
+                            class="filter-button active"
+                            data-filter="all"
+                            type="button"
+                        >
+                            All
+                        </button>
+
+                        <button
+                            class="filter-button"
+                            data-filter="active"
+                            type="button"
+                        >
+                            Active
+                        </button>
+
+                        <button
+                            class="filter-button"
+                            data-filter="completed"
+                            type="button"
+                        >
+                            Completed
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- TASK TABLE -->
+
+                <div class="table-container">
+
+                    <table class="tasks-table">
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Task</th>
+
+                                <th>Date</th>
+
+                                <th>Status</th>
+
+                                <th>Priority</th>
+
+                                <th>Actions</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <!-- JavaScript inserts task rows here -->
+
+                        <tbody id="taskList">
+
+                        </tbody>
+
+                    </table>
+
+
+                    <!-- Empty message -->
+
+                    <div class="empty-state" id="emptyState">
+
+                        <img
+                            src="images/hearts.png"
+                            alt=""
+                            class="empty-image"
+                        >
+
+                        <h3>Your list is waiting!</h3>
+
+                        <p>
+                            Add your first task and make
+                            something happen today.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================
+                 FOOTER
+            ================================== -->
+
+            <footer class="main-footer">
+
+                <img src="images/sparkles.png" alt="">
+
+                <p id="motivationalMessage">
+                    You are doing better than you think. ♡
+                </p>
+
+                <img src="images/sparkles.png" alt="">
+
+            </footer>
+
+
+        </main>
+
+    </div>
+
+</body>
+</html>

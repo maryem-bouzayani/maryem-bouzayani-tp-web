@@ -1,0 +1,748 @@
+
+/* =========================================
+   TOONIVERSE
+   Complete Website Stylesheet
+========================================= */
+
+
+/* =========================================
+   1. GLOBAL STYLES
+========================================= */
+
+/* Color variables: define colors once and reuse them */
+:root {
+    --purple: #242044;
+    --coral: #FF6B6B;
+    --yellow: #FFD166;
+    --mint: #75DCC5;
+    --cream: #FFF5E8;
+    --white: #FFFFFF;
+    --text: #39344F;
+    --shadow: 0 8px 25px rgba(36, 32, 68, 0.12);
+}
+
+/* Reset default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* General page settings */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* Images should never overflow their containers */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Remove default link decoration */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Buttons inherit the website font */
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* Make form elements inherit the font too */
+input,
+select {
+    font-family: inherit;
+}
+
+
+/* =========================================
+   2. HEADER AND NAVIGATION
+========================================= */
+
+.header {
+    width: 100%;
+    min-height: 85px;
+    padding: 15px 7%;
+    background-color: var(--purple);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Logo */
+.logo img {
+    width: 145px;
+    height: auto;
+}
+
+/* Navigation links */
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.navigation a {
+    color: var(--white);
+    font-size: 15px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.navigation a:hover {
+    color: var(--yellow);
+}
+
+/* Hamburger button: hidden on desktop */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    padding: 5px;
+}
+
+/* The three hamburger lines */
+.menu-toggle span {
+    display: block;
+    width: 27px;
+    height: 3px;
+    margin: 5px 0;
+    background-color: var(--white);
+    border-radius: 5px;
+}
+
+
+/* =========================================
+   3. HOME SECTION
+========================================= */
+
+.home {
+    min-height: 650px;
+    padding: 80px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    background:
+        radial-gradient(circle at 85% 20%, rgba(117, 220, 197, 0.25), transparent 28%),
+        var(--cream);
+}
+
+/* Text side */
+.home-content {
+    flex: 1;
+    max-width: 570px;
+}
+
+.home-content h5 {
+    color: var(--coral);
+    font-size: 17px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.home-content h1 {
+    color: var(--purple);
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.12;
+    margin-bottom: 25px;
+}
+
+.home-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    max-width: 520px;
+}
+
+/* Explore menu link styled as a button */
+.home-button {
+    display: inline-block;
+    background-color: var(--coral);
+    color: var(--white);
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-weight: bold;
+
+    transition: all 0.3s ease;
+}
+
+.home-button:hover {
+    background-color: var(--purple);
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+}
+
+/* Image side */
+.home-image {
+    flex: 1;
+    max-width: 520px;
+}
+
+.home-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 35px;
+    box-shadow: var(--shadow);
+}
+
+
+/* =========================================
+   4. GENERAL SECTION HEADING
+========================================= */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    color: var(--purple);
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: var(--text);
+    font-size: 16px;
+}
+
+
+/* =========================================
+   5. MENU SECTION
+========================================= */
+
+.menu {
+    padding: 90px 7%;
+    background-color: var(--white);
+}
+
+/* Filter area */
+.menu-filters {
+    background-color: var(--cream);
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 45px;
+}
+
+.menu-filters h3 {
+    color: var(--purple);
+    margin-bottom: 20px;
+    font-size: 21px;
+}
+
+/* Studio checkboxes */
+.studio-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.studio-filters label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    background-color: var(--white);
+    padding: 10px 16px;
+    border-radius: 25px;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.studio-filters label:hover {
+    background-color: var(--mint);
+}
+
+/* Checkbox color */
+.studio-filters input {
+    accent-color: var(--coral);
+    cursor: pointer;
+}
+
+/* Category dropdown */
+.category-filter {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+}
+
+.category-filter label {
+    color: var(--purple);
+    font-weight: bold;
+}
+
+.category-filter select {
+    padding: 12px 15px;
+    border: 2px solid var(--mint);
+    border-radius: 10px;
+    background-color: var(--white);
+    color: var(--purple);
+    font-size: 15px;
+    outline: none;
+}
+
+/* Food cards container */
+.food-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Individual food card */
+.food-card {
+    background-color: var(--cream);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card hover effect */
+.food-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(36, 32, 68, 0.2);
+}
+
+/* Food image */
+.food-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+/* Card text */
+.food-info {
+    padding: 22px;
+}
+
+.food-info h3 {
+    color: var(--purple);
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.food-origin {
+    color: var(--coral);
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.food-info p:not(.food-origin) {
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+/* Price */
+.food-price {
+    display: inline-block;
+    background-color: var(--yellow);
+    color: var(--purple);
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* JavaScript adds this class to cards that don't match */
+.food-card.hidden {
+    display: none;
+}
+
+
+/* =========================================
+   6. ABOUT SECTION
+========================================= */
+
+.about {
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    background-color: var(--cream);
+}
+
+.about-image {
+    flex: 1;
+    max-width: 520px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 30px;
+    box-shadow: var(--shadow);
+}
+
+.about-content {
+    flex: 1;
+    max-width: 550px;
+}
+
+.about-content h2 {
+    color: var(--purple);
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.about-content p {
+    font-size: 16px;
+    margin-bottom: 18px;
+    line-height: 1.8;
+}
+
+.about-content h3 {
+    color: var(--coral);
+    font-size: 22px;
+    margin-top: 25px;
+}
+
+
+/* =========================================
+   7. RESERVATION SECTION
+========================================= */
+
+.reservation {
+    padding: 90px 8%;
+    background-color: var(--purple);
+}
+
+/* Different heading colors on dark background */
+.reservation .section-heading h2 {
+    color: var(--white);
+}
+
+.reservation .section-heading p {
+    color: var(--cream);
+}
+
+/* Reservation form */
+#reservation-form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 35px;
+
+    background-color: var(--white);
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+}
+
+/* Each form field */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    color: var(--purple);
+    font-weight: bold;
+}
+
+/* Input fields */
+.form-group input {
+    width: 100%;
+    padding: 13px 15px;
+
+    border: 2px solid #E5E2ED;
+    border-radius: 10px;
+
+    font-size: 15px;
+    outline: none;
+
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus {
+    border-color: var(--mint);
+}
+
+/* Submit button */
+.reservation-button {
+    width: 100%;
+    padding: 15px;
+
+    border: none;
+    border-radius: 30px;
+
+    background-color: var(--coral);
+    color: var(--white);
+
+    font-size: 16px;
+    font-weight: bold;
+
+    transition: all 0.3s ease;
+}
+
+.reservation-button:hover {
+    background-color: var(--purple);
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   8. FOOTER
+========================================= */
+
+.footer {
+    background-color: #19162F;
+    color: var(--white);
+    padding: 55px 8% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer h2 {
+    color: var(--yellow);
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.footer h3 {
+    color: var(--mint);
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    color: #E5E2ED;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    padding-top: 20px;
+}
+
+
+/* =========================================
+   9. RESPONSIVE DESIGN — TABLETS
+========================================= */
+
+@media (max-width: 992px) {
+
+    .header {
+        padding: 15px 5%;
+    }
+
+    .navigation {
+        gap: 20px;
+    }
+
+    .home {
+        padding: 65px 5%;
+        gap: 30px;
+    }
+
+    .home-image img {
+        height: 350px;
+    }
+
+    .food-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about {
+        padding: 70px 5%;
+        gap: 35px;
+    }
+
+    .footer-content {
+        gap: 25px;
+    }
+}
+
+
+/* =========================================
+   10. RESPONSIVE DESIGN — MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    /* Header */
+    .header {
+        min-height: 75px;
+    }
+
+    .logo img {
+        width: 120px;
+    }
+
+    /* Show hamburger button */
+    .menu-toggle {
+        display: block;
+    }
+
+    /* Hide navigation until JavaScript opens it */
+    .navigation {
+        display: none;
+
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+
+        background-color: var(--purple);
+        padding: 10px 0 20px;
+    }
+
+    /* JavaScript adds this class when menu is opened */
+    .navigation.active {
+        display: flex;
+    }
+
+    .navigation a {
+        width: 100%;
+        text-align: center;
+        padding: 14px;
+    }
+
+    .navigation a:hover {
+        background-color: rgba(255, 255, 255, 0.08);
+    }
+
+    /* Home */
+    .home {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 7%;
+    }
+
+    .home-content {
+        max-width: 100%;
+    }
+
+    .home-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .home-image {
+        width: 100%;
+    }
+
+    .home-image img {
+        height: 300px;
+    }
+
+    /* Menu */
+    .menu {
+        padding: 65px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 31px;
+    }
+
+    .menu-filters {
+        padding: 22px;
+    }
+
+    .studio-filters {
+        gap: 10px;
+    }
+
+    .food-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* About */
+    .about {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 7%;
+    }
+
+    .about-image {
+        width: 100%;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    /* Reservation */
+    .reservation {
+        padding: 65px 6%;
+    }
+
+    #reservation-form {
+        padding: 25px;
+    }
+
+    /* Footer */
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 30px;
+    }
+}
+
+
+/* =========================================
+   11. SMALL MOBILE SCREENS
+========================================= */
+
+@media (max-width: 400px) {
+
+    .home-content h1 {
+        font-size: 34px;
+    }
+
+    .home-content h5 {
+        font-size: 14px;
+    }
+
+    .home-content p {
+        font-size: 15px;
+    }
+
+    .section-heading h2,
+    .about-content h2 {
+        font-size: 28px;
+    }
+
+    .food-info {
+        padding: 18px;
+    }
+}

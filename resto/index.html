@@ -1,0 +1,503 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TOONIVERSE | From Your Screen to Your Plate</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript -->
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <a href="#home" class="logo">
+            <img src="images/logo.png" alt="TOONIVERSE logo">
+        </a>
+
+        <button
+            type="button"
+            class="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="site-nav">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+        <nav class="navigation" id="site-nav">
+
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#reservation">Reservation</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HOME SECTION -->
+        <section id="home" class="home">
+
+            <div class="home-content">
+
+                <h5>Welcome to TOONIVERSE</h5>
+
+                <h1>Your Favorite Animated Foods, Now Real.</h1>
+
+                <p>
+                    Travel through your favorite animated universes
+                    and discover iconic dishes recreated in real life.
+                    From the Krabby Patty to Ichiraku Ramen,
+                    your imagination is on the menu.
+                </p>
+
+                <a href="#menu" class="home-button">
+                    Explore Our Menu
+                </a>
+
+            </div>
+
+            <div class="home-image">
+
+                <img
+                    src="images/food.jpg"
+                    alt="A delicious selection of food inspired by animation">
+
+            </div>
+
+        </section>
+
+
+        <!-- MENU SECTION -->
+        <section id="menu" class="menu">
+
+            <div class="section-heading">
+
+                <h2>Explore Our Menu</h2>
+
+                <p>
+                    Discover iconic dishes from your favorite
+                    animated universes.
+                </p>
+
+            </div>
+
+
+            <!-- STUDIO FILTERS -->
+            <div class="menu-filters">
+
+                <h3>Explore by Universe</h3>
+
+                <div class="studio-filters">
+
+                    <label>
+                        <input type="checkbox" value="disney"
+                            data-studio-filter>
+                        Disney
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="pixar"
+                            data-studio-filter>
+                        Pixar
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="nickelodeon"
+                            data-studio-filter>
+                        Nickelodeon
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="cartoon-network"
+                            data-studio-filter>
+                        Cartoon Network
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="anime"
+                            data-studio-filter>
+                        Anime
+                    </label>
+
+                    <label>
+                        <input type="checkbox" value="other"
+                            data-studio-filter>
+                        Other Animation
+                    </label>
+
+                </div>
+
+
+                <!-- FOOD CATEGORY FILTER -->
+                <div class="category-filter">
+
+                    <label for="food-category">
+                        Explore by Food Category
+                    </label>
+
+                    <select id="food-category">
+
+                        <option value="all">All Foods</option>
+                        <option value="burger">Burgers</option>
+                        <option value="sandwich">Sandwiches</option>
+                        <option value="main">Main Dishes</option>
+                        <option value="dessert">Desserts</option>
+                        <option value="drink">Drinks</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOOD CARDS -->
+            <div class="food-container">
+
+                <!-- KRABBY PATTY -->
+                <article class="food-card"
+                    data-studio="nickelodeon"
+                    data-category="burger">
+
+                    <img src="images/krabby-patty.jpg"
+                        alt="Krabby Patty inspired burger">
+
+                    <div class="food-info">
+
+                        <h3>Krabby Patty</h3>
+
+                        <p class="food-origin">
+                            Inspired by SpongeBob SquarePants
+                        </p>
+
+                        <p>
+                            A delicious burger inspired by the
+                            famous underwater restaurant.
+                        </p>
+
+                        <span class="food-price">Price: TBD</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ADVENTURE TIME SANDWICH -->
+                <article class="food-card"
+                    data-studio="cartoon-network"
+                    data-category="sandwich">
+
+                    <img src="images/adventure-sandwich.jpg"
+                        alt="Adventure Time inspired sandwich">
+
+                    <div class="food-info">
+
+                        <h3>Adventure Sandwich</h3>
+
+                        <p class="food-origin">
+                            Inspired by Adventure Time
+                        </p>
+
+                        <p>
+                            A legendary sandwich packed with
+                            delicious ingredients.
+                        </p>
+
+                        <span class="food-price">Price: TBD</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- WE BARE BEARS CALZONE -->
+                <article class="food-card"
+                    data-studio="cartoon-network"
+                    data-category="main">
+
+                    <img src="images/bears-calzone.jpg"
+                        alt="Calzone inspired by We Bare Bears">
+
+                    <div class="food-info">
+
+                        <h3>Bear Calzone</h3>
+
+                        <p class="food-origin">
+                            Inspired by We Bare Bears
+                        </p>
+
+                        <p>
+                            A warm, cheesy calzone inspired by
+                            the adventures of the three bears.
+                        </p>
+
+                        <span class="food-price">Price: TBD</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- MIRACULOUS MACARONS -->
+                <article class="food-card"
+                    data-studio="other"
+                    data-category="dessert">
+
+                    <img src="images/miraculous-macarons.jpg"
+                        alt="Colorful macarons inspired by Miraculous">
+
+                    <div class="food-info">
+
+                        <h3>Miraculous Macarons</h3>
+
+                        <p class="food-origin">
+                            Inspired by Miraculous
+                        </p>
+
+                        <p>
+                            Colorful French macarons with
+                            delicious flavors.
+                        </p>
+
+                        <span class="food-price">Price: TBD</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- ADVENTURE TIME APPLE PIE -->
+                <article class="food-card"
+                    data-studio="cartoon-network"
+                    data-category="dessert">
+
+                    <img src="images/apple-pie.jpg"
+                        alt="Apple pie inspired by Adventure Time">
+
+                    <div class="food-info">
+
+                        <h3>Enchanted Apple Pie</h3>
+
+                        <p class="food-origin">
+                            Inspired by Adventure Time
+                        </p>
+
+                        <p>
+                            A sweet and comforting apple pie
+                            with a magical touch.
+                        </p>
+
+                        <span class="food-price">Price: TBD</span>
+
+                    </div>
+
+                </article>
+
+
+                <!-- NARUTO RAMEN -->
+                <article class="food-card"
+                    data-studio="anime"
+                    data-category="main">
+
+                    <img src="images/ichiraku-ramen.jpg"
+                        alt="Ichiraku ramen inspired by Naruto">
+
+                    <div class="food-info">
+
+                        <h3>Ichiraku Ramen</h3>
+
+                        <p class="food-origin">
+                            Inspired by Naruto
+                        </p>
+
+                        <p>
+                            A warm ramen bowl inspired by
+                            Naruto's favorite meal.
+                        </p>
+
+                        <span class="food-price">Price: TBD</span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about">
+
+            <div class="about-image">
+
+                <img src="images/restaurant.jpg"
+                    alt="The magical TOONIVERSE restaurant atmosphere">
+
+            </div>
+
+            <div class="about-content">
+
+                <h2>More Than Just Food</h2>
+
+                <p>
+                    Remember the dishes that made you hungry
+                    while watching your favorite cartoons?
+                    At TOONIVERSE, we bring those memories
+                    to life.
+                </p>
+
+                <p>
+                    We recreate iconic animated foods and
+                    transform your favorite fictional flavors
+                    into real-life experiences.
+                </p>
+
+                <h3>From Your Screen to Your Plate.</h3>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESERVATION SECTION -->
+        <section id="reservation" class="reservation">
+
+            <div class="section-heading">
+
+                <h2>Reserve Your Table</h2>
+
+                <p>
+                    Your next adventure starts with a reservation.
+                </p>
+
+            </div>
+
+            <form id="reservation-form">
+
+                <div class="form-group">
+
+                    <label for="customer-name">
+                        Your Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="customer-name"
+                        name="name"
+                        placeholder="Enter your name"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="reservation-date">
+                        Reservation Date
+                    </label>
+
+                    <input
+                        type="date"
+                        id="reservation-date"
+                        name="date"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="people">
+                        Number of People
+                    </label>
+
+                    <input
+                        type="number"
+                        id="people"
+                        name="people"
+                        min="1"
+                        max="20"
+                        placeholder="Number of guests"
+                        required>
+
+                </div>
+
+
+                <button type="submit" class="reservation-button">
+                    Book a Table
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <h2>TOONIVERSE</h2>
+
+                <p>From Your Screen to Your Plate.</p>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Contact Us</h3>
+
+                <p>Email: TOONIVERSE@example.com</p>
+
+                <p>Phone:+216 99 999 999</p>
+
+            </div>
+
+
+            <div class="footer-hours">
+
+                <h3>Opening Hours</h3>
+
+                <p>Monday - Friday: 11:00 - 22:00</p>
+
+                <p>Saturday - Sunday: 12:00 - 23:00</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>&copy; 2026 TOONIVERSE. All rights reserved.</p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
